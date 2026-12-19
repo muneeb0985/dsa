@@ -4,9 +4,9 @@
 
 A collection of **Data Structures and Algorithms (DSA)** implementations and programming exercises developed using **Java** as part of university coursework and independent practice.
 
-This repository focuses on building a strong foundation in computer science through hands-on implementation of fundamental data structures, classic algorithms, and problem-solving exercises.
+This repository focuses on developing a strong understanding of fundamental computer science concepts through practical implementation. It covers essential data structures, classic algorithms, programming exercises, and problem-solving techniques.
 
-Rather than relying entirely on Java's built-in implementations, the repository emphasizes understanding how data structures operate internally, how algorithms process information, and how different approaches affect performance and efficiency.
+Rather than relying entirely on Java's built-in implementations, the repository emphasizes understanding how data structures work internally, how algorithms process information, and how different approaches affect performance and efficiency.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
@@ -38,18 +38,19 @@ Rather than relying entirely on Java's built-in implementations, the repository 
 
 ## 📖 Overview
 
-Data Structures and Algorithms are fundamental to writing efficient software and solving computational problems.
+Data Structures and Algorithms are fundamental to developing efficient software and solving computational problems.
 
-This repository brings together Java implementations and exercises covering different ways of organizing data, processing information, and developing solutions to programming problems.
+This repository brings together Java implementations and programming exercises covering different ways of organizing data, processing information, and developing solutions to programming challenges.
 
 It serves as a practical learning resource for:
 
-- Understanding how fundamental data structures work.
-- Implementing common operations using Java.
+- Understanding how fundamental data structures work internally.
+- Implementing common data structure operations using Java.
 - Exploring classic searching and sorting algorithms.
 - Practicing recursion and algorithmic problem-solving.
 - Understanding time and space complexity.
-- Strengthening programming logic through practical exercises.
+- Strengthening programming logic through hands-on exercises.
+- Developing clean and structured Java code.
 
 The repository is maintained as an ongoing collection of university lab work and additional programming practice.
 
@@ -57,9 +58,11 @@ The repository is maintained as an ongoing collection of university lab work and
 
 ## 📚 What's Inside
 
+The repository is organized around fundamental data structures, algorithms, university exercises, and independent programming practice.
+
 ### 🗂️ 1. Data Structures
 
-Fundamental data structures and their underlying operations.
+Implementations and exercises covering fundamental methods of storing, organizing, and accessing data.
 
 | Data Structure | Concepts Covered |
 |---|---|
@@ -84,10 +87,10 @@ Practical implementations of classic algorithms and problem-solving techniques.
 
 ### 🎓 3. University Lab Exercises
 
-Programming exercises completed as part of university coursework.
+Programming exercises developed as part of university coursework.
 
 - Practical implementations of concepts covered in lectures.
-- Exercises designed to strengthen Java programming fundamentals.
+- Exercises focused on strengthening Java programming fundamentals.
 - Solutions to different data structure and algorithm problems.
 - Hands-on practice with fundamental programming concepts.
 
@@ -121,28 +124,35 @@ Additional implementations and exercises focused on improving programming and an
 
 ## 🧠 Core Concepts
 
-The repository focuses on developing an understanding of the following computer science concepts.
+The repository focuses on developing a practical understanding of important computer science concepts.
 
 ### 1. Data Organization
+
 Understanding how different data structures store, organize, access, and manipulate information.
 
 ### 2. Algorithm Design
-Learning how to approach computational problems and develop logical solutions.
+
+Learning how to approach computational problems, develop logical solutions, and implement them using Java.
 
 ### 3. Time Complexity
+
 Understanding how an algorithm's execution time changes as the input size increases.
 
 ### 4. Space Complexity
-Analyzing the amount of additional memory required by different algorithms.
+
+Analyzing the amount of additional memory required by different algorithms and implementations.
 
 ### 5. Problem-Solving
+
 Breaking complex problems into smaller, manageable steps and translating solutions into working code.
 
 ### 6. Java Programming
+
 Strengthening Java fundamentals, object-oriented programming concepts, and implementation skills.
 
 ### 7. Code Quality
-Practicing readable, structured, and maintainable code.
+
+Practicing readable, structured, and maintainable code through consistent programming exercises.
 
 ---
 
@@ -157,13 +167,14 @@ The primary objectives of this repository are to:
 - Improve understanding of recursion and algorithmic logic.
 - Analyze time and space complexity.
 - Strengthen logical thinking and analytical problem-solving abilities.
+- Build confidence in writing efficient Java programs.
 - Prepare for technical interviews and more advanced programming concepts.
 
 ---
 
 ## ⚙️ Getting Started
 
-Follow these steps to run the Java programs locally.
+Follow these steps to set up and run the Java programs locally.
 
 ### Prerequisites
 
@@ -186,6 +197,8 @@ cd DSA-in-Java
 ```
 
 ### 3. Verify Java Installation
+
+Check the installed Java version:
 
 ```bash
 java -version
@@ -210,7 +223,7 @@ Open the repository in your preferred IDE or code editor, such as:
 
 ## ▶️ Running Java Programs
 
-You can compile and execute individual Java programs using the terminal.
+Individual Java programs can be compiled and executed directly through the terminal.
 
 ### Compile a Java File
 
@@ -230,7 +243,7 @@ java Example
 
 ## 📈 Learning Approach
 
-This repository follows a practical learning approach:
+This repository follows a practical, implementation-focused learning process.
 
 ```text
        UNDERSTAND THE CONCEPT
